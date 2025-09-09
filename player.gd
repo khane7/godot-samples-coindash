@@ -45,6 +45,6 @@ func _on_area_entered(area: Area2D):
 	if area.is_in_group("powerups"):
 		area.pickup()
 		pickup.emit("powerup")
-	if area.is_in_group("obstacle"):
+	if area.is_in_group("obstacles"):
 		hurt.emit()
 		die()
